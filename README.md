@@ -1,3 +1,3 @@
  Git Artur Owsiak 28134
 
-Pierwszy commit
+Pierwszy commitDruga linia
